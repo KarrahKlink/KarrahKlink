@@ -5,7 +5,7 @@ I'm currently studying Software Engineering and learning Python. I've also had s
 
 I'm still figuring things out, learning as I go and trying to build up my skills through different projects. I'd eventually love to work in **Platform Engineering**, so I'm interested in learning more about infrastructure, automation and how everything fits together behind the scenes.
 
-## 💻 Languages & Technologies
+## 💻 Languages
 - Python (currently learning!)
 - JavaScript
 - C#
